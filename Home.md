@@ -6,3 +6,4 @@ Team Members:
 * Shraavan Divakarla
 * Kenneth Emeremnu
 * Matthew Anderson
+* Rahul Erukulla
