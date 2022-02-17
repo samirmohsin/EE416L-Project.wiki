@@ -26,6 +26,6 @@ We will be utilizing the Agile development cycle for this project with a sprint 
 ### Choice of Tools and Approach:
 * Python - for general development of the product including back-end
 * MongoDB - for data storage/retrieval
-* Github Issues - for issue tracking
+* Jira - for issue tracking
 * React.js - for front end development
 * Heroku - cloud deployment
