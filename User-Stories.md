@@ -69,5 +69,16 @@
 * Be notified when I am checking in units to HW Set 1 when I previously checked them out from HW Set 2, so I can correct my check-in to the right HW set
 * Be notified when I am checking in units to HW Set 2 when I previously checked them out from HW Set 1, so I can correct my check-in to the right HW set
 
+### Data Access 
+
+**Feature 1: search through and preview datasets based on specific interests**
+* A display area that lists out the datasets
+* Access to any of the datasets on the list
+* Input filters based on types of data desired by the user
+
+**Feature 2: download certain datasets as a zip file to manage for my own projects**
+* Provide users broader access with the ability to download datasets as a zip file
+
+
 
 
