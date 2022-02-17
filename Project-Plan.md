@@ -6,3 +6,7 @@
 * Kenneth Emeremnu
 * Matthew Anderson
 * Rahul Erukulla
+
+### Sprint Velocity:
+
+We will be utilizing the Agile development cycle for this project with a sprint velocity of 1 week per development cycle.
