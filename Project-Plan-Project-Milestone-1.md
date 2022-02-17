@@ -33,16 +33,7 @@ We will be utilizing the Agile development cycle for this project with a sprint 
 
 Approach:
 * We will use these tools to aid us in both development and collaboration.
-* We will use:
-  Python
-  MongoDB
-  React.js
-  to develop the application and its features
-* We will use:
-  Jira
-  Github issues
-  to collaborate on the development and organize the workflow
-* We will use:
-  Heroku
-  to deploy the final product
+* We will use: Python, MongoDB, and React.js to develop the application and its features
+* We will use: Jira and Github issues to collaborate on the development and organize the workflow
+* We will use Heroku to deploy the final product
 
