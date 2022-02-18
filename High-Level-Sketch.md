@@ -5,6 +5,10 @@
 
 
 # Resource Management High-Level Sketch
+![image](https://user-images.githubusercontent.com/55000167/154614084-9740a515-5220-475a-a22f-fe7b6a387f9a.png)
+
+
+![image](https://user-images.githubusercontent.com/55000167/154614156-29105b0b-11ad-4967-a0ad-c8859d089021.png)
 
 
 # Data Access High-Level Sketch
