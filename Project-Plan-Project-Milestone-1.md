@@ -18,6 +18,17 @@ We will be utilizing the Agile development cycle for this project with a sprint 
 * Discord - for messaging/general communication
 
 
+### Implementation Methodology
+
+We will be using the Agile approach, breaking down the project into smaller “sprints” that allow us multiple phases for testing and feedback
+For coding, we plan to implement most of the back-end using Python. Things like 
+API
+server-to-client communication 
+will be here. 
+The front end of development will be implemented in React.js. The user interface will be here.
+We will be using a shared Github repository to be able to share source files, executables, etc.
+For unit testing, we plan to use our user stories to see if everything is as we want and is working correctly
+We will combine the works of our team members together piece by piece until it is a finished product
 
 
 
