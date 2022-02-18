@@ -22,8 +22,8 @@ We will be utilizing the Agile development cycle for this project with a sprint 
 
 We will be using the Agile approach, breaking down the project into smaller “sprints” that allow us multiple phases for testing and feedback
 For coding, we plan to implement most of the back-end using Python. Things like 
-API
-server-to-client communication 
+* API
+* server-to-client communication 
 will be here. 
 The front end of development will be implemented in React.js. The user interface will be here.
 We will be using a shared Github repository to be able to share source files, executables, etc.
