@@ -13,5 +13,6 @@
 
 # Data Access High-Level Sketch
 
-![dataAccess](https://user-images.githubusercontent.com/61140646/154590773-54a80f37-7699-4e61-9793-4db06c26f50b.png)
+![image](https://user-images.githubusercontent.com/61140646/154768516-c5b14964-18dd-459c-8a5c-d1217b04c145.png)
+
 
