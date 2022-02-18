@@ -38,10 +38,10 @@ will be here.
 
 
 ### Choice of Tools and Approach:
-* Python - For general development of product including back-end development
+* Python - For the general development of the product including back-end development
 * MongoDB - For data storage and retrieval 
 * Github Issues - for issue tracking
-* Jira - for feature development and sprint progress 
+* Github Projects- Project board to track user stories that are on the to-do list, in progress, and completed
 * React.js - Front-end development
 * Heroku - Cloud deployment
 
