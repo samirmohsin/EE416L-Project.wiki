@@ -7,9 +7,13 @@
 * Matthew Anderson
 * Rahul Erukulla
 
-### Sprint Velocity:
+### Sprint Description:
 
 We will be utilizing the Agile development cycle for this project with a sprint velocity of 1 week per development cycle.
+* We plan on using a sprint cycle of 1 week and meeting 2-3 times a week to update each other on our progress. 
+* Each Thursday will be the start of a new sprint cycle.
+* At the start of each sprint, team members will be assigned tasks to finish by the end of the sprint and update the other team members on their progress.
+* If a task is not finished that sprint cycle, it becomes a priority to finish it in the next sprint cycle so we do not fall behind schedule.
 
 ### Collaboration Tools:
 
